@@ -10,9 +10,15 @@
 
 ### 在新电脑首次安装（Windows PowerShell 一行命令）
 ```powershell
-git clone https://github.com/<你的GitHub用户名>/tiktok-us-replicator.git "$HOME\.gemini\config\plugins\tiktok-us-replicator"
+git clone https://github.com/a44513372-a11y/tiktok-us-replicator.git "$HOME\.gemini\config\plugins\tiktok-us-replicator"
 ```
-（Mac / Linux 路径为 `~/.gemini/config/plugins/tiktok-us-replicator`）
+（Mac / Linux 终端命令：`git clone https://github.com/a44513372-a11y/tiktok-us-replicator.git ~/.gemini/config/plugins/tiktok-us-replicator`）
+
+### 在其他电脑拉取最新更新
+直接对 AI 说：**“帮我把 tiktok-us-replicator skill 从 GitHub 拉取最新更新”**，或在终端执行：
+```powershell
+git -C "$HOME\.gemini\config\plugins\tiktok-us-replicator" pull
+```
 
 ### 日常调用与更新方式
 - **直接调用拆解**：“用 TikTok 美区复刻 skill 拆解这条视频”
