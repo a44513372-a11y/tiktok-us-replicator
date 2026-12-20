@@ -1,0 +1,11 @@
+{
+  "name": "tiktok-us-replicator",
+  "displayName": "TikTok 美区带货 1:1 拆解与复刻",
+  "version": "1.0.0",
+  "description": "TikTok 美区带货视频 1:1 逐帧拆解与通用换品 AI 复刻工作流（含二合一 MD 报告规范与爆款通用提示词模板库）。",
+  "suggestedPrompts": [
+    "用 TikTok 美区复刻 skill 帮我拆解这条带货视频并生成二合一 MD 提示词",
+    "调出已保存的 19 秒美区耳环通用换品完整提示词模板",
+    "更新我的 TikTok 美区复刻 skill，新增一个爆款模板或修改规则"
+  ]
+}
